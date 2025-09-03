@@ -8,7 +8,7 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY)
 // Placing user order from frontend
 const placeOrder = async(req,res) =>{
 
-    const frontend_url = "https://tomato-food-delivery-frontend-17nf.onrender.com/"
+    const frontend_url = "https://tomato-food-delivery-frontend-y6kv.onrender.com/"
 
     try {
         const newOrder = new orderModel({
