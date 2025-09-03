@@ -14,4 +14,4 @@ export const assets ={
     parcel_icon
 }
 
-export const url = 'https://tomato-food-delivery-backend-4xyh.onrender.com'
+export const url = 'https://tomato-food-delivery-backend-iowg.onrender.com'
